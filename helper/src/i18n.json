@@ -1,0 +1,42 @@
+{
+  "category": {
+    "zh": "MOS 形变",
+    "en": "MOS Deform"
+  },
+  "name": {
+    "zh": "mos_线性擦除",
+    "en": "mos_linearwipe"
+  },
+  "description": {
+    "zh": "高精度定向线性擦除转场：按图层定向投影边界精准计算 0%–100% 完整擦除进度（含波浪幅值与羽化余量），支持柔和羽化、可溢出至擦除区的双层边缘高光、正弦/三角/锯齿噪波动画边缘与翻转。",
+    "en": "Precision oriented linear wipe transition: sweeps cleanly from 0% to 100% across the layer's oriented extent (accounting for wave amplitude and feather margin), with smooth feather, overflowing dual-layer edge glow, animated Sine/Triangle/Jagged Noise edges, and invert."
+  },
+  "groups": {
+    "边缘高光": { "zh": "边缘高光", "en": "Edge Glow" },
+    "波浪边缘": { "zh": "波浪边缘", "en": "Wave Edge" },
+    "输出": { "zh": "输出", "en": "Output" }
+  },
+  "params": {
+    "completion": { "name": { "zh": "过渡完成 %", "en": "Completion %" } },
+    "angle": { "name": { "zh": "擦除角度", "en": "Wipe Angle" } },
+    "feather": { "name": { "zh": "羽化 px", "en": "Feather px" } },
+
+    "edge_glow_width": { "name": { "zh": "高光宽度 px", "en": "Edge Glow Width px" } },
+    "edge_glow_intensity": { "name": { "zh": "高光强度 %", "en": "Edge Glow Intensity %" } },
+    "edge_glow_color": { "name": { "zh": "高光颜色", "en": "Edge Glow Color" } },
+
+    "wave_amp": { "name": { "zh": "波浪幅度 px", "en": "Wave Amplitude px" } },
+    "wave_freq": { "name": { "zh": "波浪频率", "en": "Wave Frequency" } },
+    "wave_speed": { "name": { "zh": "波浪速度 (周/秒)", "en": "Wave Speed (cyc/s)" } },
+    "wave_shape": {
+      "name": { "zh": "波浪形状", "en": "Wave Shape" },
+      "options": {
+        "zh": ["正弦波 (Sine)", "三角波 (Triangle)", "锯齿噪波 (Jagged Noise)"],
+        "en": ["Sine", "Triangle", "Jagged Noise"]
+      }
+    },
+
+    "invert": { "name": { "zh": "反转擦除", "en": "Invert" } },
+    "mix": { "name": { "zh": "总体混合 %", "en": "Mix %" } }
+  }
+}
